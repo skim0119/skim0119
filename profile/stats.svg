@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Seung Hyun Kim&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 510, Total Commits  (last year) : 1194, Total PRs: 464, Total Issues: 210, Contributed to (last year): 8</desc>
+        <desc id="descId">Total Stars Earned: 510, Total Commits  (last year) : 1213, Total PRs: 464, Total Issues: 210, Contributed to (last year): 8</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 12.836754959674737;
+        stroke-dashoffset: 12.758300166942819;
       }
     }
   
